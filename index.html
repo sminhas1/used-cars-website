@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Used Cars Dealership</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Uncle T's Used Car Dealership</h1>
+    <p>Browse our available used cars</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <input type="text" id="searchInput" placeholder="Search by make or model..." />
+
+      <select id="priceFilter">
+        <option value="all">All Prices</option>
+        <option value="under20000">Under $20,000</option>
+        <option value="over20000">Over $20,000</option>
+      </select>
+    </section>
+
+    <section id="carContainer" class="car-container"></section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
